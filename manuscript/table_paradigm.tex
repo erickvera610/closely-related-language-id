@@ -1,0 +1,29 @@
+\begin{tabular}{@{}llcc@{}}
+\toprule
+Contrast & Windows & Fixed hyperparameters & Re-tuned \\
+\midrule
+LR-123 $-$ MC2 & clean, 20 & 1.3 [0.4, 2.1] & 0.1 [$-$0.7, 0.9] \\
+ & clean, 50 & 0.4 [$-$0.2, 0.9] & 0.4 [$-$0.2, 0.9] \\
+ & clean, 100 & 0.1 [$-$0.1, 0.4] & $-$0.1 [$-$0.4, 0.2] \\
+ & clean, 20, trained on 50 & $-$0.9 [$-$1.7, $-$0.03] & n/a \\
+ & stripped, retrained & 1.3 [0.6, 1.9] & 1.0 [0.4, 1.7] \\
+ & stripped, trained on clean & $-$0.3 [$-$1.2, 0.6] & n/a \\
+ & shuffled, retrained & 13.4 [12.2, 14.6] & 12.1 [11.0, 13.2] \\
+\addlinespace
+LR-12 $-$ MC1 & clean, 20 & 0.5 [$-$0.1, 1.2] & 0.7 [$-$0.04, 1.5] \\
+ & clean, 50 & 0.0 [$-$0.6, 0.5] & 0.0 [$-$0.6, 0.5] \\
+ & clean, 100 & 0.2 [$-$0.1, 0.6] & 0.4 [0.02, 0.7] \\
+ & clean, 20, trained on 50 & $-$0.6 [$-$1.4, 0.1] & n/a \\
+ & stripped, retrained & 0.9 [0.4, 1.5] & 1.2 [0.5, 1.8] \\
+ & stripped, trained on clean & $-$2.5 [$-$3.2, $-$1.7] & n/a \\
+ & shuffled, retrained & 0.8 [0.1, 1.5] & 1.0 [0.1, 1.8] \\
+\addlinespace
+LR-1 $-$ NB & clean, 20 & 0.6 [$-$0.1, 1.3] & 0.6 [$-$0.2, 1.3] \\
+ & clean, 50 & 0.3 [$-$0.3, 1.0] & 0.3 [$-$0.3, 0.9] \\
+ & clean, 100 & $-$0.1 [$-$0.7, 0.5] & 0.0 [$-$0.6, 0.5] \\
+ & clean, 20, trained on 50 & $-$1.6 [$-$2.5, $-$0.7] & n/a \\
+ & stripped, retrained & 0.0 [$-$0.8, 0.8] & 0.0 [$-$0.8, 0.8] \\
+ & stripped, trained on clean & $-$1.0 [$-$1.9, $-$0.2] & n/a \\
+ & shuffled, retrained & 0.3 [$-$0.3, 1.0] & 0.5 [$-$0.1, 1.1] \\
+\bottomrule
+\end{tabular}

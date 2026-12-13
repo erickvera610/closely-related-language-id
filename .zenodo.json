@@ -1,0 +1,28 @@
+{
+ "title": "Order, diacritics or length? Code, window sets and results of a controlled evaluation of character-level models for discriminating closely related languages",
+ "upload_type": "dataset",
+ "description": "Code, window sets (Universal Dependencies 2.19), per-run results, per-window predictions and figures of a controlled evaluation of character-level models for discriminating Spanish/Portuguese, Czech/Slovak and Danish/Norwegian Bokmal.",
+ "creators": [
+  {
+   "name": "Vera Mercado, Erik Jose",
+   "affiliation": "Luddy School of Informatics, Computing, and Engineering, Indiana University Indianapolis",
+   "orcid": "0000-0002-7725-3546"
+  },
+  {
+   "name": "Vera, Johann",
+   "affiliation": "Witchger School of Engineering, Marian University",
+   "orcid": "0000-0001-9594-5960"
+  }
+ ],
+ "keywords": [
+  "language identification",
+  "closely related languages",
+  "Universal Dependencies",
+  "diacritics",
+  "benchmark"
+ ],
+ "license": "cc-by-sa-4.0",
+ "access_right": "open",
+ "notes": "Window sets, per-run results, per-window predictions, parameters of the trained HMMs and figures: CC BY-SA 4.0 (file LICENSE-DATA; the licence field of this record). Code (folders code/ and shared/, check scripts): MIT licence (file LICENSE). Windows from UD_Spanish-GSD, UD_Portuguese-GSD and UD_Czech-FicTree are not included; the generator recreates them from the UD release.",
+ "version": "1.0.0"
+}

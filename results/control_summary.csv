@@ -1,0 +1,151 @@
+model,test_set,language,unit,recall,ci95_lo,ci95_hi,runs
+NC,"official, reference models",cs,block,79.25000190734863,75.881226,82.46913,3
+NC,"official, control models",cs,block,79.24999992052713,75.88916,82.46111,3
+NC,held-out documents,cs,block,78.66666714350382,76.170235,81.06558,3
+NC,held-out documents,cs,doc,78.66666714350382,75.324905,82.11926,3
+NC,"official, reference models",sk,block,62.99999952316284,59.700687,66.32959,3
+NC,"official, control models",sk,block,64.66666658719382,61.31768,67.996346,3
+NC,held-out documents,sk,block,72.66666889190674,69.16296,76.08203,3
+NC,held-out documents,sk,doc,72.66666889190674,68.31034,76.83417,3
+NC,held-out works,sk,block,74.70833311478296,73.17063,76.18971,12
+NC,held-out works,sk,doc,74.70833311478296,73.19715,76.19406,12
+NC,"official, work-control models",sk,block,65.37500023841858,62.189026,68.525154,12
+NC,work rozpravky,sk,block,80.9166669845581,78.326195,83.40994,3
+NC,work psiakoza,sk,block,75.08333126703897,72.0781,78.01702,3
+NC,work orwell1984,sk,block,60.33333341280619,56.711895,63.866943,3
+NC,work mojaprvalaska,sk,block,82.5000007947286,79.49371,85.235245,3
+NB,"official, reference models",cs,block,89.83333110809326,87.71522,91.84918,3
+NB,"official, control models",cs,block,89.74999984105429,87.53846,91.81893,3
+NB,held-out documents,cs,block,91.66666865348816,89.96796,93.283516,3
+NB,held-out documents,cs,doc,91.66666865348816,90.16281,93.0681,3
+NB,"official, reference models",sk,block,90.3333326180776,88.44968,92.16186,3
+NB,"official, control models",sk,block,89.91666634877524,88.03364,91.747154,3
+NB,held-out documents,sk,block,93.91666650772095,92.04041,95.60485,3
+NB,held-out documents,sk,doc,93.91666650772095,92.01069,95.59539,3
+NB,held-out works,sk,block,95.29166718324026,94.556015,95.990166,12
+NB,held-out works,sk,doc,95.29166718324026,94.54152,96.00689,12
+NB,"official, work-control models",sk,block,91.1041667064031,89.34659,92.796974,12
+NB,work rozpravky,sk,block,97.33333388964334,96.31549,98.2688,3
+NB,work psiakoza,sk,block,95.333331823349,93.87499,96.66727,3
+NB,work orwell1984,sk,block,91.41666889190674,89.43174,93.267,3
+NB,work mojaprvalaska,sk,block,97.08333412806192,95.7098,98.25372,3
+LR-uni,"official, reference models",cs,block,89.66666460037231,87.4934,91.7638,3
+LR-uni,"official, control models",cs,block,89.16666507720947,87.02707,91.19838,3
+LR-uni,held-out documents,cs,block,90.83333412806192,89.119576,92.49031,3
+LR-uni,held-out documents,cs,doc,90.83333412806192,89.14401,92.52814,3
+LR-uni,"official, reference models",sk,block,89.74999984105429,87.79394,91.604935,3
+LR-uni,"official, control models",sk,block,91.08333190282187,89.212395,92.83711,3
+LR-uni,held-out documents,sk,block,95.08333206176758,93.47327,96.55275,3
+LR-uni,held-out documents,sk,doc,95.08333206176758,93.5476,96.462715,3
+LR-uni,held-out works,sk,block,95.45833319425583,94.76058,96.12673,12
+LR-uni,held-out works,sk,doc,95.45833319425583,94.746475,96.14074,12
+LR-uni,"official, work-control models",sk,block,90.81250031789145,89.008545,92.51002,12
+LR-uni,work rozpravky,sk,block,96.33333285649618,95.155075,97.405876,3
+LR-uni,work psiakoza,sk,block,96.5833326180776,95.41183,97.65531,3
+LR-uni,work orwell1984,sk,block,92.66666769981384,90.88875,94.3394,3
+LR-uni,work mojaprvalaska,sk,block,96.24999960263571,94.77663,97.550896,3
+MLP-uni,"official, reference models",cs,block,88.58333428700766,86.35315,90.71338,3
+MLP-uni,"official, control models",cs,block,91.00000262260437,88.93922,92.97605,3
+MLP-uni,held-out documents,cs,block,92.33333468437195,90.720795,93.86492,3
+MLP-uni,held-out documents,cs,doc,92.33333468437195,90.82459,93.86311,3
+MLP-uni,"official, reference models",sk,block,91.25000039736429,89.37141,93.03842,3
+MLP-uni,"official, control models",sk,block,87.8333330154419,85.7408,89.86618,3
+MLP-uni,held-out documents,sk,block,93.83333325386047,92.18101,95.37431,3
+MLP-uni,held-out documents,sk,doc,93.83333325386047,92.25515,95.28657,3
+MLP-uni,held-out works,sk,block,95.24999956289926,94.55164,95.91068,12
+MLP-uni,held-out works,sk,doc,95.24999956289926,94.52629,95.940216,12
+MLP-uni,"official, work-control models",sk,block,90.00000009934107,88.27182,91.68728,12
+MLP-uni,work rozpravky,sk,block,97.33333388964334,96.29947,98.268265,3
+MLP-uni,work psiakoza,sk,block,95.16666531562805,93.768585,96.4451,3
+MLP-uni,work orwell1984,sk,block,92.75000095367432,91.08209,94.32219,3
+MLP-uni,work mojaprvalaska,sk,block,95.74999809265137,94.24598,97.074356,3
+LR-uni-tfidf,"official, reference models",cs,block,89.83333309491476,87.73457,91.83373,3
+LR-uni-tfidf,"official, control models",cs,block,89.083331823349,86.951096,91.12126,3
+LR-uni-tfidf,held-out documents,cs,block,91.33333365122476,89.66414,92.93808,3
+LR-uni-tfidf,held-out documents,cs,doc,91.33333365122476,89.641945,92.96736,3
+LR-uni-tfidf,"official, reference models",sk,block,89.66666658719382,87.80862,91.4792,3
+LR-uni-tfidf,"official, control models",sk,block,90.74999888737997,88.88118,92.49199,3
+LR-uni-tfidf,held-out documents,sk,block,94.83333230018616,93.254005,96.26927,3
+LR-uni-tfidf,held-out documents,sk,doc,94.83333230018616,93.25318,96.252975,3
+LR-uni-tfidf,held-out works,sk,block,95.27083287636438,94.550186,95.95228,12
+LR-uni-tfidf,held-out works,sk,doc,95.27083287636438,94.53726,95.96392,12
+LR-uni-tfidf,"official, work-control models",sk,block,91.25000039736429,89.577576,92.845535,12
+LR-uni-tfidf,work rozpravky,sk,block,95.99999785423279,94.72426,97.17307,3
+LR-uni-tfidf,work psiakoza,sk,block,95.99999984105429,94.780426,97.12334,3
+LR-uni-tfidf,work orwell1984,sk,block,93.16666722297668,91.41412,94.79622,3
+LR-uni-tfidf,work mojaprvalaska,sk,block,95.91666658719382,94.42529,97.25169,3
+MC1,"official, reference models",cs,block,96.91666762034097,95.603355,98.070496,3
+MC1,"official, control models",cs,block,97.08333412806192,95.72661,98.24856,3
+MC1,held-out documents,cs,block,97.25000262260437,96.20914,98.19449,3
+MC1,held-out documents,cs,doc,97.25000262260437,96.229546,98.21328,3
+MC1,"official, reference models",sk,block,90.6666656335195,88.729675,92.488205,3
+MC1,"official, control models",sk,block,90.49999912579855,88.6033,92.31949,3
+MC1,held-out documents,sk,block,97.50000039736429,96.334946,98.51845,3
+MC1,held-out documents,sk,doc,97.50000039736429,95.99785,98.7216,3
+MC1,held-out works,sk,block,97.9791671037674,97.53565,98.39716,12
+MC1,held-out works,sk,doc,97.9791671037674,97.52053,98.42037,12
+MC1,"official, work-control models",sk,block,91.0416672627131,89.26007,92.72173,12
+MC1,work rozpravky,sk,block,98.58333468437195,97.863106,99.19762,3
+MC1,work psiakoza,sk,block,99.25000071525574,98.733444,99.67672,3
+MC1,work orwell1984,sk,block,95.41666507720947,94.01279,96.710556,3
+MC1,work mojaprvalaska,sk,block,98.66666793823242,97.87508,99.34372,3
+LR-12,"official, reference models",cs,block,94.9999988079071,93.31304,96.549736,3
+LR-12,"official, control models",cs,block,95.08333206176758,93.29944,96.69738,3
+LR-12,held-out documents,cs,block,96.49999737739563,95.35674,97.55184,3
+LR-12,held-out documents,cs,doc,96.49999737739563,95.0252,97.71381,3
+LR-12,"official, reference models",sk,block,93.4166669845581,91.691315,95.01181,3
+LR-12,"official, control models",sk,block,93.75,92.114746,95.23919,3
+LR-12,held-out documents,sk,block,98.0833351612091,97.17015,98.913956,3
+LR-12,held-out documents,sk,doc,98.0833351612091,97.10064,98.92292,3
+LR-12,held-out works,sk,block,98.39583386977515,97.98269,98.782005,12
+LR-12,held-out works,sk,doc,98.39583386977515,97.98993,98.78056,12
+LR-12,"official, work-control models",sk,block,93.95833313465118,92.34976,95.405075,12
+LR-12,work rozpravky,sk,block,99.25000071525574,98.725204,99.6783,3
+LR-12,work psiakoza,sk,block,99.50000047683716,99.07023,99.83814,3
+LR-12,work orwell1984,sk,block,96.41666611035666,95.15664,97.554146,3
+LR-12,work mojaprvalaska,sk,block,98.416668176651,97.50785,99.20499,3
+MC2,"official, reference models",cs,block,97.91666865348816,96.96138,98.75559,3
+MC2,"official, control models",cs,block,97.91666865348816,96.830956,98.84149,3
+MC2,held-out documents,cs,block,99.00000095367432,98.362526,99.56811,3
+MC2,held-out documents,cs,doc,99.00000095367432,98.343864,99.6024,3
+MC2,"official, reference models",sk,block,92.83333420753479,91.23652,94.377754,3
+MC2,"official, control models",sk,block,94.33333277702332,92.86954,95.768684,3
+MC2,held-out documents,sk,block,98.7500011920929,98.017044,99.39391,3
+MC2,held-out documents,sk,doc,98.7500011920929,97.864624,99.4791,3
+MC2,held-out works,sk,block,99.29166734218597,99.01562,99.54305,12
+MC2,held-out works,sk,doc,99.29166734218597,99.004974,99.55056,12
+MC2,"official, work-control models",sk,block,93.72916668653488,92.37462,95.03347,12
+MC2,work rozpravky,sk,block,99.08333420753479,98.50891,99.580414,3
+MC2,work psiakoza,sk,block,99.91666674613953,99.73753,100.0,3
+MC2,work orwell1984,sk,block,98.66666793823242,97.82891,99.38976,3
+MC2,work mojaprvalaska,sk,block,99.50000047683716,98.997185,99.91409,3
+LR-ngram,"official, reference models",cs,block,96.83333237965903,95.37826,98.09558,3
+LR-ngram,"official, control models",cs,block,96.8333343664805,95.368195,98.10591,3
+LR-ngram,held-out documents,cs,block,98.416668176651,97.640495,99.09909,3
+LR-ngram,held-out documents,cs,doc,98.416668176651,97.77318,99.02896,3
+LR-ngram,"official, reference models",sk,block,95.41666507720947,94.022964,96.70922,3
+LR-ngram,"official, control models",sk,block,96.24999960263571,94.95605,97.45163,3
+LR-ngram,held-out documents,sk,block,98.7500011920929,98.05705,99.3519,3
+LR-ngram,held-out documents,sk,doc,98.7500011920929,97.94559,99.41427,3
+LR-ngram,held-out works,sk,block,99.18750077486038,98.90794,99.441376,12
+LR-ngram,held-out works,sk,doc,99.18750077486038,98.89279,99.45156,12
+LR-ngram,"official, work-control models",sk,block,95.99999884764352,94.78598,97.116,12
+LR-ngram,work rozpravky,sk,block,99.33333396911621,98.834946,99.75163,3
+LR-ngram,work psiakoza,sk,block,99.6666669845581,99.21284,100.0,3
+LR-ngram,work orwell1984,sk,block,98.16666841506958,97.32373,98.920135,3
+LR-ngram,work mojaprvalaska,sk,block,99.58333373069763,99.18569,99.91562,3
+HMM,"official, reference models",cs,block,97.83333539962769,96.76481,98.74635,3
+HMM,"official, control models",cs,block,97.91666865348816,96.984344,98.74528,3
+HMM,held-out documents,cs,block,98.7500011920929,98.03716,99.364,3
+HMM,held-out documents,cs,doc,98.7500011920929,98.11669,99.36753,3
+HMM,"official, reference models",sk,block,90.6666656335195,88.8294,92.44389,3
+HMM,"official, control models",sk,block,92.75000095367432,91.10778,94.31745,3
+HMM,held-out documents,sk,block,97.83333539962769,96.77769,98.74918,3
+HMM,held-out documents,sk,doc,97.83333539962769,96.77731,98.77376,3
+HMM,held-out works,sk,block,98.6875002582868,98.35304,99.00958,12
+HMM,held-out works,sk,doc,98.6875002582868,98.33462,99.01262,12
+HMM,"official, work-control models",sk,block,92.3125003774961,90.80917,93.75607,12
+HMM,work rozpravky,sk,block,98.91666769981384,98.29979,99.4498,3
+HMM,work psiakoza,sk,block,99.16666746139526,98.63571,99.649925,3
+HMM,work orwell1984,sk,block,97.2499986489614,96.21912,98.179375,3
+HMM,work mojaprvalaska,sk,block,99.41666722297668,98.9687,99.825714,3

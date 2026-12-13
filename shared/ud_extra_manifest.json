@@ -1,0 +1,92 @@
+{
+ "UD_Spanish-PUD/es_pud-ud-test.conllu": {
+  "sha256": "542ab95a9240fb66ade9d3d234fc34dfd0d5b041bdd304f005ce3573d93418c7",
+  "bytes": 1729764,
+  "tag": "r2.19"
+ },
+ "UD_Spanish-PUD/LICENSE.txt": {
+  "sha256": "b278eb53fe50b8bb7fa0d90fb8536c35fdcaa80f9d63812cb51db539555d2a89",
+  "bytes": 19556,
+  "tag": "r2.19"
+ },
+ "UD_Spanish-PUD/README.md": {
+  "sha256": "e0f187331cb5c0a4b8afc4b209dd6b273eb9f98fe2944adaea45967987b7c668",
+  "bytes": 6805,
+  "tag": "r2.19"
+ },
+ "UD_Portuguese-PUD/pt_pud-ud-test.conllu": {
+  "sha256": "876a701d49fcee4f329361a216ab0517de6dd9fd967dce497ab58c58c8c77420",
+  "bytes": 1595533,
+  "tag": "r2.19"
+ },
+ "UD_Portuguese-PUD/LICENSE.txt": {
+  "sha256": "b278eb53fe50b8bb7fa0d90fb8536c35fdcaa80f9d63812cb51db539555d2a89",
+  "bytes": 19556,
+  "tag": "r2.19"
+ },
+ "UD_Portuguese-PUD/README.md": {
+  "sha256": "4a36c32fea7af4eb77e81d7cb8eed56743434226797712f1e0bd48f1454ec2a1",
+  "bytes": 5517,
+  "tag": "r2.19"
+ },
+ "UD_Czech-PUD/cs_pud-ud-test.conllu": {
+  "sha256": "7a4c2b96a6265acb0668ab40e19f241206897dda1018596c9cea1210faa5f582",
+  "bytes": 2215893,
+  "tag": "r2.19"
+ },
+ "UD_Czech-PUD/LICENSE.txt": {
+  "sha256": "899b1804a12ebc090b96339614eede1b64b686721b650a71430b55b5235f7f79",
+  "bytes": 202,
+  "tag": "r2.19"
+ },
+ "UD_Czech-PUD/README.md": {
+  "sha256": "198944b377c133a2e973fc8fb749a5c826324e03e5cff8f74a99affe88f46cd1",
+  "bytes": 4111,
+  "tag": "r2.19"
+ },
+ "UD_Spanish-GSD/es_gsd-ud-test.conllu": {
+  "sha256": "f6a7a64c61a089f311bc8299f87e62f3af5c92d444a5d51681d1fa42234dca95",
+  "bytes": 759383,
+  "tag": "r2.19"
+ },
+ "UD_Spanish-GSD/LICENSE.txt": {
+  "sha256": "899b1804a12ebc090b96339614eede1b64b686721b650a71430b55b5235f7f79",
+  "bytes": 202,
+  "tag": "r2.19"
+ },
+ "UD_Spanish-GSD/README.md": {
+  "sha256": "7de53a583d1f72ffb14b8b78aa5db07428c7ef6f8da7948e54c07d5101bbca38",
+  "bytes": 6690,
+  "tag": "r2.19"
+ },
+ "UD_Portuguese-GSD/pt_gsd-ud-test.conllu": {
+  "sha256": "0572d50de07593d662f7a1ff49490c7c3722612acac1d5c50916deb3d7b02a31",
+  "bytes": 1658886,
+  "tag": "r2.19"
+ },
+ "UD_Portuguese-GSD/LICENSE.txt": {
+  "sha256": "899b1804a12ebc090b96339614eede1b64b686721b650a71430b55b5235f7f79",
+  "bytes": 202,
+  "tag": "r2.19"
+ },
+ "UD_Portuguese-GSD/README.md": {
+  "sha256": "a6068ed6d43c318b8ab836b4061bb6160137995494cec1aac7a4725f5fefd2fd",
+  "bytes": 4461,
+  "tag": "r2.19"
+ },
+ "UD_Czech-FicTree/cs_fictree-ud-test.conllu": {
+  "sha256": "7c5550525f8f2b799d5b005174325829963264b1002e840f02622444d0870343",
+  "bytes": 1746625,
+  "tag": "r2.19"
+ },
+ "UD_Czech-FicTree/LICENSE.txt": {
+  "sha256": "f26f88bcce10dab8296ba1d7c4d455db46a73b18fd3a88626e882a5779cd49fe",
+  "bytes": 219,
+  "tag": "r2.19"
+ },
+ "UD_Czech-FicTree/README.md": {
+  "sha256": "0fec30fc754f3193475cd77d4f6c35df245216e0af45c686a97cef884182c2ea",
+  "bytes": 5688,
+  "tag": "r2.19"
+ }
+}

@@ -1,0 +1,2 @@
+model,config,val_acc,seconds,info
+HMM,"{""n_states"": 64}",0.93375,562.0185270309448,"{""em_iters"": [200, 200, 200, 200, 200, 200]}"

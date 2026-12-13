@@ -1,0 +1,22 @@
+\begin{tabular}{@{}lcccccc@{}}
+\toprule
+ & \multicolumn{2}{c}{es, pt, cs} & \multicolumn{2}{c}{es, pt} & \multicolumn{2}{c}{cs} \\
+\cmidrule(lr){2-3}\cmidrule(lr){4-5}\cmidrule(lr){6-7}
+Test windows from & in-source & PUD & in-source & GSD & in-source & FicTree \\
+\midrule
+Naive Bayes & 89.1 & 85.6 & 88.7 & 85.3 & 89.8 & 88.2 \\
+LR-uni & 89.4 & 86.1 & 89.3 & 86.1 & 89.7 & 88.2 \\
+MLP-uni & 89.1 & 84.9 & 89.3 & 85.8 & 88.6 & 86.3 \\
+LR-1 & 89.4 & 85.7 & 89.1 & 85.0 & 89.8 & 88.6 \\
+MC1 & 97.8 & 96.6 & 98.2 & 96.9 & 96.9 & 93.8 \\
+LR-12 & 96.7 & 96.0 & 97.6 & 96.8 & 95.0 & 92.4 \\
+MC2 & 98.6 & 98.1 & 98.9 & 98.9 & 97.9 & 95.7 \\
+LR-123 & 98.3 & 97.8 & 99.1 & 98.0 & 96.8 & 94.7 \\
+HMM (64 states) & 98.7 & 97.8 & 99.1 & 98.5 & 97.8 & 95.8 \\
+\midrule
+Gain: LR-123 $-$ LR-1 & \Cx{Cb@xsrc_order_disc_matched@insrc@diff} & \Cx{Cb@xsrc_order_disc_matched@pud@diff} & \Cx{Cb@xsrc_order_disc_matched@insrc-espt@diff} & \Cx{Cb@xsrc_order_disc_matched@gsd@diff} & \Cx{Cb@xsrc_order_disc_matched@insrc-cs@diff} & \Cx{Cb@xsrc_order_disc_matched@fictree@diff} \\
+Gain: MC1 $-$ NB & \Cx{Cb@xsrc_order_gen_bigram@insrc@diff} & \Cx{Cb@xsrc_order_gen_bigram@pud@diff} & \Cx{Cb@xsrc_order_gen_bigram@insrc-espt@diff} & \Cx{Cb@xsrc_order_gen_bigram@gsd@diff} & \Cx{Cb@xsrc_order_gen_bigram@insrc-cs@diff} & \Cx{Cb@xsrc_order_gen_bigram@fictree@diff} \\
+Change of the LR gain & \multicolumn{2}{c}{\CI{xsrc_did_disc@pud}} & \multicolumn{2}{c}{\CI{xsrc_did_disc@gsd}} & \multicolumn{2}{c}{\CI{xsrc_did_disc@fictree}} \\
+Change of the MC gain & \multicolumn{2}{c}{\CI{xsrc_did_gen@pud}} & \multicolumn{2}{c}{\CI{xsrc_did_gen@gsd}} & \multicolumn{2}{c}{\CI{xsrc_did_gen@fictree}} \\
+\bottomrule
+\end{tabular}

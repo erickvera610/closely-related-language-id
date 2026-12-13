@@ -1,0 +1,66 @@
+{
+ "hold_share": 0.15,
+ "held": {
+  "cs": {
+   "n_docs": 130,
+   "n_held_docs": 20,
+   "n_sents": 23478,
+   "n_held_sents": 3616,
+   "kept_blocks": 4966,
+   "held_blocks": 904,
+   "held_blocks_by_source": {
+    "a": 110,
+    "n": 413,
+    "s": 381
+   }
+  },
+  "sk": {
+   "n_docs": 1106,
+   "n_held_docs": 165,
+   "n_sents": 8483,
+   "n_held_sents": 1243,
+   "kept_blocks": 1810,
+   "held_blocks": 311,
+   "held_blocks_by_source": {
+    "blogsme": 1,
+    "durovic": 1,
+    "inzine": 16,
+    "milosferko2": 9,
+    "mojaprvalaska": 37,
+    "mucska": 6,
+    "orwell1984": 55,
+    "patmos": 10,
+    "programvyhlasenie": 12,
+    "psiakoza": 62,
+    "rozpravky": 100,
+    "sme": 2
+   }
+  }
+ },
+ "works": {
+  "rozpravky": {
+   "sentences": 2715,
+   "work_blocks": 679,
+   "rest_blocks": 1442,
+   "work_documents": 217
+  },
+  "psiakoza": {
+   "sentences": 1789,
+   "work_blocks": 448,
+   "rest_blocks": 1674,
+   "work_documents": 133
+  },
+  "orwell1984": {
+   "sentences": 1342,
+   "work_blocks": 336,
+   "rest_blocks": 1786,
+   "work_documents": 209
+  },
+  "mojaprvalaska": {
+   "sentences": 1021,
+   "work_blocks": 256,
+   "rest_blocks": 1866,
+   "work_documents": 109
+  }
+ }
+}

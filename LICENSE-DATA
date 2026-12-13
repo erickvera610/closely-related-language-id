@@ -1,0 +1,39 @@
+Licence of the data in this package
+===================================
+
+The window sets in `windows/`, the derived result files in `results/` and
+`predictions/`, the parameters of the trained models in `hmm_params/` and the
+figures in `figures/` are licensed under the Creative Commons
+Attribution-ShareAlike 4.0 International licence (CC BY-SA 4.0):
+https://creativecommons.org/licenses/by-sa/4.0/
+
+The window sets are derived from the raw sentence text of the following
+Universal Dependencies 2.19 treebanks (http://hdl.handle.net/11234/1-6316),
+which must be credited when the windows are reused:
+
+  UD_Spanish-AnCora        CC BY 4.0 (its README notes a GNU licence inherited
+                           from the original AnCora data)
+  UD_Portuguese-Bosque     CC BY-SA 4.0
+  UD_Czech-CAC             CC BY-SA 4.0
+  UD_Slovak-SNK            CC BY-SA 4.0
+  UD_Danish-DDT            GPL-2.0 or CC BY-SA 4.0 (used here under CC BY-SA 4.0)
+  UD_Norwegian-Bokmaal     CC BY-SA 4.0
+  UD_Spanish-PUD           CC BY-SA 3.0
+  UD_Portuguese-PUD        CC BY-SA 3.0
+  UD_Czech-PUD             CC BY-SA 4.0
+
+Two sets of evaluation windows are not included; the generator in `code/`
+(`export_windows.py --with-gsd --with-fictree`) recreates them from the user's
+own copy of the UD release:
+
+  UD_Spanish-GSD and UD_Portuguese-GSD: the treebanks are labelled CC BY-SA 4.0,
+      but their READMEs apply that licence to the annotations and say of the
+      underlying sentences that the provider claims no ownership or copyright
+      and that the sentences may be protected in some jurisdictions. The windows
+      are raw text, so they are not redistributed here.
+  UD_Czech-FicTree: CC BY-NC-SA 4.0 (non-commercial).
+
+The prediction files for GSD and FicTree contain labels and block indices only,
+no text.
+
+The code is licensed separately under the MIT licence (see `LICENSE`).

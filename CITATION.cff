@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this material, please cite it as below. Code: MIT licence (LICENSE). Window sets, results and predictions: CC BY-SA 4.0 (LICENSE-DATA)."
+title: "Order, diacritics or length? Code, window sets and results of a controlled evaluation of character-level models for discriminating closely related languages"
+authors:
+  - family-names: "Vera Mercado"
+    given-names: "Erik Jose"
+    orcid: "https://orcid.org/0000-0002-7725-3546"
+    affiliation: "Indiana University Indianapolis"
+  - family-names: "Vera"
+    given-names: "Johann"
+    orcid: "https://orcid.org/0000-0001-9594-5960"
+    affiliation: "Marian University"
+license:
+  - MIT
+  - CC-BY-SA-4.0
+version: "1.0.0"
+date-released: "2026-12-13"
+repository-code: "https://github.com/erickvera610/closely-related-language-id"

@@ -1,0 +1,19 @@
+\begin{tabular}{@{}lccccccc@{}}
+\toprule
+ & \multicolumn{2}{c}{Czech recall (\%)} & \multicolumn{3}{c}{Slovak recall (\%)} & \multicolumn{2}{c}{Pair (\%)} \\
+\cmidrule(lr){2-3}\cmidrule(lr){4-6}\cmidrule(lr){7-8}
+ & official & held-out & official & held-out & held-out & official & held-out \\
+Model & test & documents & test & documents & works & test & documents \\
+\midrule
+Naive Bayes & 89.7 & 91.7 & 89.9 & 93.9 & 95.3 & 89.8 & 92.8 \\
+LR-uni & 89.2 & 90.8 & 91.1 & 95.1 & 95.5 & 90.1 & 93.0 \\
+MLP-uni & 91.0 & 92.3 & 87.8 & 93.8 & 95.2 & 89.4 & 93.1 \\
+LR-1 & 89.1 & 91.3 & 90.7 & 94.8 & 95.3 & 89.9 & 93.1 \\
+\addlinespace
+MC1 & 97.1 & 97.3 & 90.5 & 97.5 & 98.0 & 93.8 & 97.4 \\
+LR-12 & 95.1 & 96.5 & 93.8 & 98.1 & 98.4 & 94.4 & 97.3 \\
+MC2 & 97.9 & 99.0 & 94.3 & 98.8 & 99.3 & 96.1 & 98.9 \\
+LR-123 & 96.8 & 98.4 & 96.2 & 98.8 & 99.2 & 96.5 & 98.6 \\
+HMM (64 states) & 97.9 & 98.8 & 92.8 & 97.8 & 98.7 & 95.3 & 98.3 \\
+\bottomrule
+\end{tabular}

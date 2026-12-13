@@ -1,0 +1,152 @@
+{
+ "UD_Spanish-AnCora/es_ancora-ud-train.conllu": {
+  "sha256": "acb96e0b3d28d8ae0288e0fb0a2d5243bd352c86bcecc0773deef5f40e612f83",
+  "bytes": 43123656,
+  "tag": "r2.19"
+ },
+ "UD_Spanish-AnCora/es_ancora-ud-dev.conllu": {
+  "sha256": "83033c89b18594a8c7d1571a0f259721714fd989974ca51bd9776bc69faba40c",
+  "bytes": 5123631,
+  "tag": "r2.19"
+ },
+ "UD_Spanish-AnCora/es_ancora-ud-test.conllu": {
+  "sha256": "4d74d95cfe5a53eacaa7adf3b7ae6ef76a7df9806fd519113e25d74c43ad2b9c",
+  "bytes": 5125757,
+  "tag": "r2.19"
+ },
+ "UD_Spanish-AnCora/LICENSE.txt": {
+  "sha256": "653702c7fdee69f7d7a439c9ba4c178c26e745479f6e6d2943bed1a9b9c7bf67",
+  "bytes": 189,
+  "tag": "r2.19"
+ },
+ "UD_Spanish-AnCora/README.md": {
+  "sha256": "695eeb9e89e7da50f08a9831c5e95063d124f873d8e47ded77c461790af467e2",
+  "bytes": 6140,
+  "tag": "r2.19"
+ },
+ "UD_Portuguese-Bosque/pt_bosque-ud-train.conllu": {
+  "sha256": "b56d7124af821e2968302c38298904ec67af342304a33ae8a9dc4fa57df89648",
+  "bytes": 11291250,
+  "tag": "r2.19"
+ },
+ "UD_Portuguese-Bosque/pt_bosque-ud-dev.conllu": {
+  "sha256": "f8a67abae12fbab85a3995204a6459d1958c11065062d4ea5349d6b914e78f81",
+  "bytes": 1873903,
+  "tag": "r2.19"
+ },
+ "UD_Portuguese-Bosque/pt_bosque-ud-test.conllu": {
+  "sha256": "9a824650b7a02cf411f6e09b39e8fb423c85e1a5fb3a55b87e7f4c0c2ea5b3bb",
+  "bytes": 1819980,
+  "tag": "r2.19"
+ },
+ "UD_Portuguese-Bosque/LICENSE.txt": {
+  "sha256": "ab3a36080055dd29ad2b59162e43d1368c7f15643666bea982d4e103f546e025",
+  "bytes": 269,
+  "tag": "r2.19"
+ },
+ "UD_Portuguese-Bosque/README.md": {
+  "sha256": "6b603f73859f6648bf9bf3d4e582cfb9507995972d2d948b11b61ab9f19614ab",
+  "bytes": 7861,
+  "tag": "r2.19"
+ },
+ "UD_Czech-CAC/cs_cac-ud-train.conllu": {
+  "sha256": "1610d3a21dfd7f031812615ffc55e76130865199a601207a85fc67fd329d66fd",
+  "bytes": 52551142,
+  "tag": "r2.19"
+ },
+ "UD_Czech-CAC/cs_cac-ud-dev.conllu": {
+  "sha256": "cc901bd9ab673f4b078341ffc61b9e8e9e46800a2ef84828b32fea3af273f179",
+  "bytes": 1219612,
+  "tag": "r2.19"
+ },
+ "UD_Czech-CAC/cs_cac-ud-test.conllu": {
+  "sha256": "2f4c2c2cf793b2cbe6fb5710ec5072953de0ccb53a4e7fdf599caf4517d479ff",
+  "bytes": 1213426,
+  "tag": "r2.19"
+ },
+ "UD_Czech-CAC/LICENSE.txt": {
+  "sha256": "67cf342547eeab140125de0ee854aab0649171ab73c80b9fb8e489eceb079dec",
+  "bytes": 265,
+  "tag": "r2.19"
+ },
+ "UD_Czech-CAC/README.md": {
+  "sha256": "e25edba52afec05b042859db68c735192d51a4e84a1f07b55c0df29d578758cc",
+  "bytes": 8076,
+  "tag": "r2.19"
+ },
+ "UD_Slovak-SNK/sk_snk-ud-train.conllu": {
+  "sha256": "086b3ec1b48bc5942ac42ae274d9a26a75633152b1d444c649369aa4faa5d825",
+  "bytes": 7626608,
+  "tag": "r2.19"
+ },
+ "UD_Slovak-SNK/sk_snk-ud-dev.conllu": {
+  "sha256": "5660577846d500db86ab139618518d106e0191a100155ee4e7d37254d6036819",
+  "bytes": 1202759,
+  "tag": "r2.19"
+ },
+ "UD_Slovak-SNK/sk_snk-ud-test.conllu": {
+  "sha256": "3cdd11080a868685cf1fd5d20274603754aea00930847130c5d9e1b90ff5136b",
+  "bytes": 1215043,
+  "tag": "r2.19"
+ },
+ "UD_Slovak-SNK/LICENSE.txt": {
+  "sha256": "899b1804a12ebc090b96339614eede1b64b686721b650a71430b55b5235f7f79",
+  "bytes": 202,
+  "tag": "r2.19"
+ },
+ "UD_Slovak-SNK/README.md": {
+  "sha256": "c302b50710b03c7e3775269139126368e9d97f57eed771330da73ffc1c0eac2f",
+  "bytes": 4840,
+  "tag": "r2.19"
+ },
+ "UD_Danish-DDT/da_ddt-ud-train.conllu": {
+  "sha256": "82142edce62478a88465f0388a47a629626826d9f770f76d0928b9090ac2638d",
+  "bytes": 5137454,
+  "tag": "r2.19"
+ },
+ "UD_Danish-DDT/da_ddt-ud-dev.conllu": {
+  "sha256": "52e31ea1c1c2d159e927beecaf509e74bfdb39be014a60da2fd8cf73522005cb",
+  "bytes": 660005,
+  "tag": "r2.19"
+ },
+ "UD_Danish-DDT/da_ddt-ud-test.conllu": {
+  "sha256": "d4365f42a2b6390dec74e9526156a19d5686d817112e2dda7e90bd4967c63ff8",
+  "bytes": 639325,
+  "tag": "r2.19"
+ },
+ "UD_Danish-DDT/LICENSE.txt": {
+  "sha256": "df653272772ee86b0098bfc640b0ab583f6ecf59bb6254b82feaba3aed3ed93c",
+  "bytes": 20013,
+  "tag": "r2.19"
+ },
+ "UD_Danish-DDT/README.md": {
+  "sha256": "54afd0e605cae5e7a8494a330edacf784f500e086694c21da573e56cae7c4f35",
+  "bytes": 6684,
+  "tag": "r2.19"
+ },
+ "UD_Norwegian-Bokmaal/no_bokmaal-ud-train.conllu": {
+  "sha256": "d33da7503a18226fe00c160a9eb3636b8c35e7df9d2c5eaeb9bd5ab55bde0bf3",
+  "bytes": 15883026,
+  "tag": "r2.19"
+ },
+ "UD_Norwegian-Bokmaal/no_bokmaal-ud-dev.conllu": {
+  "sha256": "282a0ed68207f010a24c6ebc1a5771e50aee28253bd18212650a90bd8e8ba698",
+  "bytes": 2371202,
+  "tag": "r2.19"
+ },
+ "UD_Norwegian-Bokmaal/no_bokmaal-ud-test.conllu": {
+  "sha256": "e30a21e4bce9c2466b5bb24daa9974933f1e35b3b5c6459415ebb12498cc10b5",
+  "bytes": 1949632,
+  "tag": "r2.19"
+ },
+ "UD_Norwegian-Bokmaal/LICENSE.txt": {
+  "sha256": "e2e22c4319169c3fe5be5b9d6596a57f1d5a062620086103e1dc78ba5dde6741",
+  "bytes": 68,
+  "tag": "r2.19"
+ },
+ "UD_Norwegian-Bokmaal/README.md": {
+  "sha256": "31b4d09ab3eb7e0efa5a8368c39c917e5b7b75c8f840db89236b3f154866bdae",
+  "bytes": 8049,
+  "tag": "r2.19"
+ }
+}

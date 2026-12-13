@@ -1,0 +1,12 @@
+\begin{tabular}{@{}lccccc@{}}
+\toprule
+ & \multicolumn{3}{c}{Window length (clean)} & \multicolumn{2}{c}{50 characters} \\
+\cmidrule(lr){2-4}\cmidrule(lr){5-6}
+Model & 20 & 50 & 100 & stripped & shuffled \\
+\midrule
+HMM, 32 states, floor $10^{-3}$ & 78.1 $\pm$ 0.7 & 90.5 $\pm$ 0.5 & 94.8 $\pm$ 0.9 & 87.0 $\pm$ 1.3 & 81.1 $\pm$ 0.6 \\
+HMM, 64 states, floor $10^{-3}$ & 81.3 $\pm$ 1.0 & 92.5 $\pm$ 0.7 & 97.4 $\pm$ 0.2 & 90.0 $\pm$ 0.4 & 81.3 $\pm$ 0.7 \\
+HMM, 64 states, selected floor & 82.0 $\pm$ 0.6 & 93.3 $\pm$ 0.3 & 97.9 $\pm$ 0.2 & 90.4 $\pm$ 0.7 & 82.6 $\pm$ 0.6 \\
+MC1 & 79.6 $\pm$ 0.9 & 92.5 $\pm$ 0.4 & 97.4 $\pm$ 0.1 & 88.3 $\pm$ 0.8 & 79.4 $\pm$ 1.2 \\
+\bottomrule
+\end{tabular}

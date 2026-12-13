@@ -1,0 +1,58 @@
+treebank,split,source,sentences,documents,candidate_windows_50,split_sentences,split_blocks,split_documents,split_paragraph_marks,split_candidate_windows_50
+es_ancora,train,CESS-CAST-P,6833,675.0,6728,14287,3572,1312.0,0,14130
+es_ancora,train,CESS-CAST-A,4503,405.0,4502,14287,3572,1312.0,0,14130
+es_ancora,train,3LB-CAST,2951,232.0,2900,14287,3572,1312.0,0,14130
+es_ancora,val,CESS-CAST-P,802,84.0,800,1654,414,155.0,0,1645
+es_ancora,val,CESS-CAST-A,565,47.0,559,1654,414,155.0,0,1645
+es_ancora,val,3LB-CAST,287,24.0,286,1654,414,155.0,0,1645
+es_ancora,test,CESS-CAST-P,809,93.0,793,1721,431,168.0,0,1703
+es_ancora,test,CESS-CAST-A,647,52.0,644,1721,431,168.0,0,1703
+es_ancora,test,3LB-CAST,265,23.0,266,1721,431,168.0,0,1703
+pt_bosque,train,CP,3855,730.0,3818,7018,1755,1475.0,0,6895
+pt_bosque,train,CF,3163,745.0,3077,7018,1755,1475.0,0,6895
+pt_bosque,val,CP,649,124.0,644,1172,293,244.0,0,1159
+pt_bosque,val,CF,523,120.0,515,1172,293,244.0,0,1159
+pt_bosque,test,CP,646,124.0,631,1167,292,242.0,0,1142
+pt_bosque,test,CF,521,118.0,511,1167,292,242.0,0,1142
+cs_cac,train,s,10715,66.0,10653,23478,5870,130.0,0,22960
+cs_cac,train,n,9868,50.0,9626,23478,5870,130.0,0,22960
+cs_cac,train,a,2895,14.0,2681,23478,5870,130.0,0,22960
+cs_cac,val,s,242,1.0,236,603,151,3.0,0,596
+cs_cac,val,a,204,1.0,200,603,151,3.0,0,596
+cs_cac,val,n,157,1.0,160,603,151,3.0,0,596
+cs_cac,test,a,263,1.0,254,628,157,3.0,0,605
+cs_cac,test,n,209,1.0,195,628,157,3.0,0,605
+cs_cac,test,s,156,1.0,156,628,157,3.0,0,605
+sk_snk,train,rozpravky,2715,224.0,1768,8483,2121,1106.0,0,6139
+sk_snk,train,psiakoza,1789,135.0,1327,8483,2121,1106.0,0,6139
+sk_snk,train,orwell1984,1342,341.0,889,8483,2121,1106.0,0,6139
+sk_snk,train,mojaprvalaska,1021,110.0,760,8483,2121,1106.0,0,6139
+sk_snk,train,inzine,403,73.0,290,8483,2121,1106.0,0,6139
+sk_snk,train,milosferko2,308,27.0,294,8483,2121,1106.0,0,6139
+sk_snk,train,programvyhlasenie,274,27.0,272,8483,2121,1106.0,0,6139
+sk_snk,train,patmos,202,37.0,169,8483,2121,1106.0,0,6139
+sk_snk,train,mucska,190,78.0,188,8483,2121,1106.0,0,6139
+sk_snk,train,durovic,89,23.0,84,8483,2121,1106.0,0,6139
+sk_snk,train,sme,86,21.0,59,8483,2121,1106.0,0,6139
+sk_snk,train,raczovaoslov,24,3.0,19,8483,2121,1106.0,0,6139
+sk_snk,train,blogsme,20,6.0,9,8483,2121,1106.0,0,6139
+sk_snk,train,milosferko,20,1.0,11,8483,2121,1106.0,0,6139
+sk_snk,val,wikipedia,979,165.0,917,1060,265,183.0,0,980
+sk_snk,val,sme,81,18.0,63,1060,265,183.0,0,980
+sk_snk,test,wikipedia2,736,92.0,646,1061,266,121.0,0,961
+sk_snk,test,wikipedia,325,29.0,315,1061,266,121.0,0,961
+da_ddt,train,(not marked),4383,,4246,4383,1096,,0,4246
+da_ddt,val,(not marked),564,,551,564,141,,0,551
+da_ddt,test,(not marked),565,,555,565,142,,0,555
+no_bokmaal,train,(not marked),15696,,14499,15696,3924,,1821,14499
+no_bokmaal,val,(not marked),2409,,2149,2409,603,,199,2149
+no_bokmaal,test,(not marked),1939,,1824,1939,485,,162,1824
+es_pud,test,n,500,215.0,500,1000,250,397.0,0,1000
+es_pud,test,w,500,182.0,500,1000,250,397.0,0,1000
+pt_pud,test,n,500,215.0,500,1000,250,397.0,0,1000
+pt_pud,test,w,500,182.0,500,1000,250,397.0,0,1000
+cs_pud,test,n,500,215.0,498,1000,250,397.0,0,997
+cs_pud,test,w,500,182.0,499,1000,250,397.0,0,997
+es_gsd,test,(not marked),427,,425,427,107,,0,425
+pt_gsd,test,(not marked),1200,,1197,1200,300,,0,1197
+cs_fictree,test,(not marked),1291,8.0,1056,1291,323,8.0,146,1056
