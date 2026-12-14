@@ -1,5 +1,7 @@
 # Order, diacritics or length? Code, window sets and results
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25169757.svg)](https://doi.org/10.5281/zenodo.25169757)
+
 Code, window sets, per-run results, per-window predictions and figures for the
 article "Order, diacritics or length? A controlled evaluation of character-level
 models for discriminating closely related languages" by Erik Jose Vera Mercado
@@ -205,3 +207,23 @@ Window sampling and model initialisation use the seeds 0, 1 and 2; block phases,
 shuffling, mixtures and the bootstrap use generators derived from fixed seeds
 stated in the code. Selected hyperparameters: `results/selected_hyperparameters.json`
 (first version) and `results/selected_hyperparameters_revision.json` (revision).
+
+## How to cite
+
+Please cite the version archived on Zenodo:
+
+> Vera Mercado, E. J., & Vera, J. (2026). *Order, diacritics or length? Code, window sets and results of a controlled evaluation of character-level models for discriminating closely related languages* (Version 1.0.0) [Data set]. Zenodo. https://doi.org/10.5281/zenodo.25169757
+
+```bibtex
+@dataset{vera_mercado_2026_25169757,
+  author    = {Vera Mercado, Erik Jose and Vera, Johann},
+  title     = {{Order, diacritics or length? Code, window sets and results of a controlled evaluation of character-level models for discriminating closely related languages}},
+  year      = {2026},
+  publisher = {Zenodo},
+  version   = {1.0.0},
+  doi       = {10.5281/zenodo.25169757},
+  url       = {https://doi.org/10.5281/zenodo.25169757}
+}
+```
+
+The DOI [10.5281/zenodo.25169756](https://doi.org/10.5281/zenodo.25169756) refers to all versions and always resolves to the latest one. `CITATION.cff` holds the same information for the "Cite this repository" button of GitHub.

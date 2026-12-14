@@ -1,5 +1,6 @@
 cff-version: 1.2.0
 message: "If you use this material, please cite it as below. Code: MIT licence (LICENSE). Window sets, results and predictions: CC BY-SA 4.0 (LICENSE-DATA)."
+type: dataset
 title: "Order, diacritics or length? Code, window sets and results of a controlled evaluation of character-level models for discriminating closely related languages"
 authors:
   - family-names: "Vera Mercado"
@@ -16,3 +17,8 @@ license:
 version: "1.0.0"
 date-released: "2026-12-13"
 repository-code: "https://github.com/erickvera610/closely-related-language-id"
+doi: "10.5281/zenodo.25169757"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.25169756"
+    description: "All versions on Zenodo; resolves to the latest version"
